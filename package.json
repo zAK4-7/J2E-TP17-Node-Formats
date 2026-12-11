@@ -1,0 +1,14 @@
+{
+  "name": "j2e-tp17-json-xml-protobuf",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Compare JSON, XML and Protobuf serialization of the same data with Node.js",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "protobufjs": "^7.4.0",
+    "xml-js": "^1.6.11"
+  }
+}

@@ -1,0 +1,15 @@
+﻿
+=== Comparison: JSON vs XML vs Protobuf ===
+
+Format   | File      | Size (bytes) | Encode (ms) | Decode (ms)
+---------|-----------|--------------|-------------|------------
+JSON     | data.json |          237 |      0.4945 |      0.0518
+XML      | data.xml  |          296 |      0.4955 |      1.9659
+Protobuf | data.pb   |           41 |      2.2803 |      0.4222
+
+Size ratios compared to Protobuf:
+  JSON : x5.78
+  XML  : x7.22
+
+Round-trip: JSON 3, XML 3, Protobuf 3 employees
+Files written: data.json, data.xml, data.pb

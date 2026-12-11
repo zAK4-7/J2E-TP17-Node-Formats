@@ -1,0 +1,6 @@
+node_modules/
+data.json
+data.xml
+data.pb
+package-lock.json
+*.log
